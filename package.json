@@ -1,0 +1,10 @@
+{
+  "name": "tnt-gym-ljubljana",
+  "version": "1.0.0",
+  "private": true,
+  "description": "T'n'T Gym Ljubljana static website",
+  "scripts": {
+    "release": "node scripts/update-version.js",
+    "version:bump": "node scripts/update-version.js"
+  }
+}
